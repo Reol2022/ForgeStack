@@ -7,4 +7,8 @@ Pattern 是跨项目可复用的设计方案，使用前需确认其适用边界
 - [Provider Adapter](provider-adapter.md)
 - [Tool Registry](tool-registry.md)
 - [Retry + Fallback](retry-fallback.md)
-
+- [Read-only Capability Boundary](read-only-capability-boundary.md)
+- [Server-side Identity Injection](server-side-identity-injection.md)
+- [Proposal Before Mutation](proposal-before-mutation.md)
+- [Canonical Source Boundary](canonical-source-boundary.md)
+- [Safe Domain Tracing](safe-domain-tracing.md)

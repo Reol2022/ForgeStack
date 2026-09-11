@@ -41,7 +41,37 @@ ForgeStack 是一个面向软件工程与受控 AI Coding 的可复用工程实�
 
 ## 当前内容
 
-v0.1 包含 4 项原则、5 个模式、6 个初始 Skills、4 个 Playbooks、7 个模板以及 2 个脱敏案例。首批内容来自 GaitLogic 的 Agent/structured output 实践和 Framework Lab 的受控代码修改工作流；均只保留本仓库已说明的通用结论。
+v0.1 包含稳定原则、跨项目模式、可执行 Skills、Playbooks、模板、脱敏案例与 ADR。内容只保留可公开、可复用的结论，不复制来源项目的业务代码、数据、配置或规则。
+
+### From GaitLogic Planner
+
+#### Principles
+
+- [Validation Over Trust](principles/validation-over-trust.md)
+
+#### Patterns
+
+- [Read-only Capability Boundary](patterns/read-only-capability-boundary.md)
+- [Server-side Identity Injection](patterns/server-side-identity-injection.md)
+- [Proposal Before Mutation](patterns/proposal-before-mutation.md)
+- [Canonical Source Boundary](patterns/canonical-source-boundary.md)
+- [Safe Domain Tracing](patterns/safe-domain-tracing.md)
+
+#### Skills
+
+- [Structured Output Failure Boundary Debugging](skills/debugging/structured-output-failure-boundary-debugging.md)
+
+#### Playbooks
+
+- [Bounded Agent Evaluation](playbooks/bounded-agent-evaluation.md)
+
+#### Cases
+
+- [Successful Generation Misclassified as Model Unavailable](cases/gaitlogic/successful-generation-misclassified-as-model-unavailable.md)
+
+#### ADRs
+
+- [ADR-0002: Keep Canonical Knowledge Outside the Vector Store](adr/ADR-0002-keep-canonical-knowledge-outside-vector-store.md)
 
 ## 使用方式
 
@@ -58,4 +88,3 @@ v0.1 仅建立 Markdown 知识库。后续候选方向为工程资产、机器�
 ## License
 
 仓库内容以 [Apache-2.0](LICENSE) 发布。对于单纯文档的再分发，使用者仍应保留来源与许可；引用的第三方材料须遵循其原许可。
-

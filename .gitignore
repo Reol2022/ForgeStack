@@ -10,3 +10,7 @@ node_modules/
 __pycache__/
 *.py[cod]
 work/
+outputs/
+# Local SSH key material; do not commit personal credentials or identity files.
+Reol2020
+Reol2020.pub

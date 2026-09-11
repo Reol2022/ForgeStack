@@ -6,4 +6,4 @@ Playbook 组织多个 Skill，提供一类工程问题的完整闭环；每一�
 - [Debug Production Issue](debug-production-issue.md)
 - [Review AI-Generated Code](review-ai-generated-code.md)
 - [Read Framework Source](read-framework-source.md)
-
+- [Bounded Agent Evaluation](bounded-agent-evaluation.md)
