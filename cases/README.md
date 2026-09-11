@@ -1,0 +1,7 @@
+# Cases
+
+Case 是从真实项目脱敏后的问题记录。它不等于事故复述：必须给出根因、错误假设、修复和可复用工程教训。
+
+- [GaitLogic: Structured Output Failure](gaitlogic/structured-output-failure.md)
+- [Framework Lab: Controlled AI Code Change](framework-lab/controlled-ai-code-change.md)
+

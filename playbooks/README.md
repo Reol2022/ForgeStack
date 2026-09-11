@@ -1,0 +1,9 @@
+# Playbooks
+
+Playbook 组织多个 Skill，提供一类工程问题的完整闭环；每一步应有输入、输出或验收证据。
+
+- [Build AI Feature](build-ai-feature.md)
+- [Debug Production Issue](debug-production-issue.md)
+- [Review AI-Generated Code](review-ai-generated-code.md)
+- [Read Framework Source](read-framework-source.md)
+
