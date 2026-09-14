@@ -12,3 +12,8 @@ Pattern 是跨项目可复用的设计方案，使用前需确认其适用边界
 - [Proposal Before Mutation](proposal-before-mutation.md)
 - [Canonical Source Boundary](canonical-source-boundary.md)
 - [Safe Domain Tracing](safe-domain-tracing.md)
+- [TaskSpec Boundary](task-spec-boundary.md)
+- [Task Scope Boundary](task-scope-boundary.md)
+- [Context Budget](context-budget.md)
+- [Task-aware Retrieval](task-aware-retrieval.md)
+- [Evidence-backed Knowledge Unit](evidence-backed-knowledge-unit.md)

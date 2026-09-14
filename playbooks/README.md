@@ -7,3 +7,5 @@ Playbook 组织多个 Skill，提供一类工程问题的完整闭环；每一�
 - [Review AI-Generated Code](review-ai-generated-code.md)
 - [Read Framework Source](read-framework-source.md)
 - [Bounded Agent Evaluation](bounded-agent-evaluation.md)
+- [Controlled AI Code Change](controlled-ai-code-change.md)
+- [Framework Knowledge Refresh](framework-knowledge-refresh.md)

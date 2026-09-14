@@ -73,6 +73,45 @@ v0.1 包含稳定原则、跨项目模式、可执行 Skills、Playbooks、模�
 
 - [ADR-0002: Keep Canonical Knowledge Outside the Vector Store](adr/ADR-0002-keep-canonical-knowledge-outside-vector-store.md)
 
+### From Framework Lab
+
+Framework Lab 的经验补足的是 **AI-assisted Software Engineering Control**：规格、范围、可信上下文、受控修改、diff、确定性验证与验收。它为外部 Coding Agent 提供能力，不等同于 Coding Agent 本身。
+
+#### Principles
+
+- [Specification First](principles/specification-first.md)
+- [Evidence First](principles/evidence-first.md)
+- [Deterministic Acceptance](principles/deterministic-acceptance.md)
+
+#### Patterns
+
+- [TaskSpec Boundary](patterns/task-spec-boundary.md)
+- [Task Scope Boundary](patterns/task-scope-boundary.md)
+- [Context Budget](patterns/context-budget.md)
+- [Task-aware Retrieval](patterns/task-aware-retrieval.md)
+- [Evidence-backed Knowledge Unit](patterns/evidence-backed-knowledge-unit.md)
+- [Tool Registry / Agent Tool Contract](patterns/tool-registry.md)
+
+#### Skills
+
+- [Task Specification](skills/ai-coding/task-specification.md)
+- [Define Safe Task Scope](skills/ai-coding/define-safe-task-scope.md)
+- [Controlled Code Change](skills/ai-coding/controlled-code-change.md)
+- [Validate AI-modified Workspace](skills/ai-coding/validate-ai-modified-workspace.md)
+- [Minimal Context Retrieval](skills/rag/minimal-context-retrieval.md)
+
+#### Playbooks
+
+- [Controlled AI Code Change](playbooks/controlled-ai-code-change.md)
+- [Read Framework Source](playbooks/read-framework-source.md)
+- [Framework Knowledge Refresh](playbooks/framework-knowledge-refresh.md)
+
+#### Cases
+
+- [Controlled AI Code Change](cases/framework-lab/controlled-ai-code-change.md)
+- [Acceptance Metric Ambiguity](cases/framework-lab/acceptance-metric-ambiguity.md)
+- [Tool Contract Schema Boundary](cases/framework-lab/tool-contract-schema-boundary.md)
+
 ## 使用方式
 
 从一个 Case 或正在解决的问题开始：先查相应 Principle，选择 Pattern，再按 Skill 或 Playbook 执行。新经验先用模板记录证据与边界，确认可泛化后再提交。阅读 [roadmap](docs/roadmap.md) 了解版本范围，贡献前阅读 [开源边界](docs/contribution-boundary.md)。

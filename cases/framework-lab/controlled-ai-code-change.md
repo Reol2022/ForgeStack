@@ -2,7 +2,7 @@
 
 ## Context
 
-Framework Lab 面向 Coding Agent 提供框架知识、TaskSpec、TaskScope、任务感知检索、Context Budget、Tool Registry、受控修改与自动验收。本案例不将其描述为重新实现 Coding Agent。
+Framework Lab 为外部 Coding Agent 提供框架知识、TaskSpec、TaskScope、任务感知检索、Context Budget、Tool Registry、受控修改支持与验收控制。它不应被描述为重新实现 Coding Agent。
 
 ## Symptom
 
@@ -18,7 +18,7 @@ Framework Lab 面向 Coding Agent 提供框架知识、TaskSpec、TaskScope、�
 
 ## Fix
 
-先形成 TaskSpec 与 TaskScope；按任务检索最小可信上下文；实施后审阅 diff 并执行 lint、typecheck、test、build 和专项验收。
+先形成 TaskSpec；分开定义检索的 TaskScope 与文件修改的 ChangePolicy；按任务检索最小可信上下文；在可恢复 workspace 中实施后审阅 diff 并执行适用检查和专项验收。
 
 ## General Principle
 
@@ -28,3 +28,13 @@ AI Coding 质量首先受任务规格、范围控制和确定性验收影响。
 
 [Task Specification](../../skills/ai-coding/task-specification.md) 与 [Controlled AI Code Change](../../skills/ai-coding/controlled-code-change.md)。
 
+## Limitations
+
+范围策略若仅在 diff 阶段检查，属于事后检测，不等于修改前文件系统强制隔离。未完成的人工验收也应保持 partial，而非接受。
+
+## Source Evidence
+
+- `cli/lib/task-context.ts#TaskSpec`
+- `cli/lib/task.ts#ChangePolicy`
+- `cli/lib/task.ts#prepareTask`
+- `cli/lib/harness-controller.ts#ExistingValidationService`

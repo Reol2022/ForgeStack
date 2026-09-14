@@ -6,4 +6,4 @@
 - [Specification First](specification-first.md)
 - [Evidence First](evidence-first.md)
 - [Validation Over Trust](validation-over-trust.md)
-
+- [Deterministic Acceptance](deterministic-acceptance.md)
