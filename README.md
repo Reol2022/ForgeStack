@@ -43,6 +43,13 @@ ForgeStack 是一个面向软件工程与受控 AI Coding 的可复用工程实�
 
 v0.1 包含稳定原则、跨项目模式、可执行 Skills、Playbooks、模板、脱敏案例与 ADR。内容只保留可公开、可复用的结论，不复制来源项目的业务代码、数据、配置或规则。
 
+### 从 GaitLogic 开发到可复用工程实践
+
+- [真实工程案例](cases/gaitlogic/README.md)：MCP 组合提案、跨端 Beta 集成、设备同步水位、Gilo 上下文与证据边界。
+- [我的 AI 辅助开发工作流](playbooks/controlled-ai-code-change.md#日常执行与分工)：从限定修改范围到独立验收。
+- [现场 Vibe Coding](playbooks/vibe-coding-live.md)：30 分钟演练、任务卡、diff 审计与反例验证。
+- [AI 变更审计模板](templates/ai-change-review-template.md) · [项目面试故事卡](career/project-storytelling/gaitlogic-engineering-stories.md)
+
 ### From GaitLogic Planner
 
 #### Principles

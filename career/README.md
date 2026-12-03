@@ -4,3 +4,6 @@
 
 可记录脱敏卡片，例如：某 AI 应用岗位询问 Vector DB 选型，暴露“只会使用、缺少系统比较”的短板，后续补充 FAISS、Qdrant、Milvus 的比较。
 
+- [GaitLogic：三个可复述的工程故事](project-storytelling/gaitlogic-engineering-stories.md)
+- [现场 Vibe Coding 演练](../playbooks/vibe-coding-live.md)
+

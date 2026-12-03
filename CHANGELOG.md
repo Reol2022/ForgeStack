@@ -2,6 +2,12 @@
 
 All notable changes to ForgeStack are documented here.
 
+## [Unreleased]
+
+- 整理 GaitLogic 组合提案、Beta 集成、异步同步与教练证据的脱敏案例。
+- 新增版本化审批与幂等回执、契约感知降级、任务状态与数据新鲜度分离模式。
+- 补充个人 AI 辅助开发工作流、现场 Vibe Coding、代码审计模板、发布门禁与面试故事卡。
+
 ## [0.1.1] - 2026-09-14
 
 - Extracted controlled AI coding practices from Framework Lab source-audit evidence.

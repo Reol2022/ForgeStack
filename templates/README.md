@@ -9,4 +9,5 @@
 - [Debug Report](debug-report-template.md)
 - [Source Reading](source-reading-template.md)
 - [Interview Card](interview-card-template.md)
+- [AI 辅助变更审计记录](ai-change-review-template.md)
 

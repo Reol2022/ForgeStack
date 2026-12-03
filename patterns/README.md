@@ -17,3 +17,6 @@ Pattern 是跨项目可复用的设计方案，使用前需确认其适用边界
 - [Context Budget](context-budget.md)
 - [Task-aware Retrieval](task-aware-retrieval.md)
 - [Evidence-backed Knowledge Unit](evidence-backed-knowledge-unit.md)
+- [版本化审批与可重放执行](versioned-approved-changeset.md)
+- [契约感知的客户端降级](contract-aware-degradation.md)
+- [异步任务状态与数据新鲜度分离](async-job-freshness.md)
