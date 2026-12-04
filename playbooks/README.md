@@ -11,3 +11,4 @@ Playbook 组织多个 Skill，提供一类工程问题的完整闭环；每一�
 - [Framework Knowledge Refresh](framework-knowledge-refresh.md)
 - [多分支集成与发布门禁](integration-release-gates.md)
 - [现场 Vibe Coding：从任务澄清到代码审计](vibe-coding-live.md)
+- [给 AI 开发搭一套最小工程环境](ai-coding-harness.md)

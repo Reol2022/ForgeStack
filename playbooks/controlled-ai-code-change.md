@@ -45,6 +45,25 @@ Requirement
 
 配套：[变更审计记录](../templates/ai-change-review-template.md)、[现场演练](vibe-coding-live.md)、[发布门禁](integration-release-gates.md)。
 
+## 按风险选择工作方式
+
+我把这套流程叫作 **Human-Guided Agentic Development（人主导的智能体开发）**，这是个人工作方式，不是行业标准。人负责需求、关键取舍和交付；AI 辅助探索、实现和验证；最终以可检查的证据验收。
+
+| 模式 | 适用场景 | 最小步骤 |
+| --- | --- | --- |
+| Fast | 低风险样式、小工具函数 | 明确验收 → 小改 → diff → 定向验证 |
+| Standard | 新接口、业务功能、组件 | 只读探索 → 人定方案 → 实现 → 独立检查关键路径 → 测试 |
+| Strict | 权限、事务、迁移、核心契约 | 方案确认 → 隔离实施 → 独立审计和负向测试 → 分层发布门禁 |
+| Explore | 陌生框架、技术选型、PoC | 提出假设 → 有限实验 → 记录证据 → 决定是否正式立项 |
+
+按影响面和可逆性选择，不按代码量选择。一行归属判定也可能需要 Strict；PoC 不能未经审查直接进入业务。闭环最后补一句：AI 哪步最有帮助、漏了什么、该补测试还是补规范。
+
+## 从源码探索到任务交接
+
+先让 AI 只读定位入口、调用链、相关测试和依赖版本；人亲自核对关键文件及一个替代方案，之后才授权修改。任务交接至少含 **Goal、Context、Requirements、Constraints、Acceptance、Deliverables**。范围、禁止事项与发布授权不可由 AI 推断。
+
+示例：[订单查询练习](../cases/ai-coding/order-query-review-drill.md)。重复的工程约束见[最小工程环境](ai-coding-harness.md)。
+
 ## Failure Handling
 
 - **知识缺失或冲突：**查受控原始来源，或停止并请求澄清；不让模型猜测。

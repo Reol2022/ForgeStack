@@ -49,6 +49,7 @@ v0.1 包含稳定原则、跨项目模式、可执行 Skills、Playbooks、模�
 - [我的 AI 辅助开发工作流](playbooks/controlled-ai-code-change.md#日常执行与分工)：从限定修改范围到独立验收。
 - [现场 Vibe Coding](playbooks/vibe-coding-live.md)：30 分钟演练、任务卡、diff 审计与反例验证。
 - [AI 变更审计模板](templates/ai-change-review-template.md) · [项目面试故事卡](career/project-storytelling/gaitlogic-engineering-stories.md)
+- [独立代码审查与五层验证](playbooks/review-ai-generated-code.md) · [AI 工程环境](playbooks/ai-coding-harness.md) · [14 天实战训练](career/interview-lessons/ai-engineering-14-day-practice.md)
 
 ### From GaitLogic Planner
 

@@ -6,4 +6,5 @@
 
 - [GaitLogic：三个可复述的工程故事](project-storytelling/gaitlogic-engineering-stories.md)
 - [现场 Vibe Coding 演练](../playbooks/vibe-coding-live.md)
+- [14 天 AI 辅助工程训练](interview-lessons/ai-engineering-14-day-practice.md)
 
