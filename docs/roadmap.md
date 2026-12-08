@@ -1,20 +1,10 @@
 # Roadmap
 
-## v0.1 - Foundation
+## 当前：正常使用和维护
 
-目标：Repository Structure、Principles、Skills、Patterns、Templates、Cases 和 Open Source Boundary。
+Forge Stack 以 Markdown 和 Git 为基础，服务于具体工程任务。优先修复失效的使用入口、过期的例子与已证实会误导验收的规则；只在真实案例提供增量价值时增加内容。项目入口见 [English](../README.md) 和[简体中文](../README.zh-CN.md)，方法说明见 [RES 与 Reol Model](reol-model.md)。
 
-验收：至少 4 Principles、5 Patterns、6 Skills、4 Playbooks、5 Templates、2 个真实脱敏 Case；README 完整且所有 Markdown 内部链接有效。
+## 暂缓
 
-## v0.2 - Engineering Assets
-
-计划增加 Checklists、示例代码、Source Reading Notes、更多真实 Case，并完善 ADR。
-
-## v0.3 - Machine-readable Skills
-
-探索 YAML Skill Schema、机器可读 metadata 与 Skill Registry，Markdown 仍是 Canonical Source。
-
-## v0.4 - AI Tool Adapters
-
-探索 Codex Adapter、Claude Code Adapter、MCP Adapter 和其他 Coding Agent Adapter；本版本不实现。
+机器可读 Skill Registry、自动开发 Harness、工具 Adapter 与自动发布不是当前能力或近期承诺。需要新增机制时，先用现有 Skill、Playbook、Template 或项目内的确定性验证证明缺口。已形成的架构决定见 [ADR](../adr/README.md)。
 
